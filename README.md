@@ -7,4 +7,4 @@ How to use it: If you open the chat, on the right corner appears a button which 
 Disclamer: This tool could you get banned. I am not responsible for any bans.
 
 ![Mod Menu Config](Mod%20Menu%20Config.png)
-![Toggle button on the right corner of chat](Toggle%20button520on%20the%20right%20corner%20of%20chat.png)
+![Toggle button on the right corner of chat](Toggle%20button%20on%20the%20right%20corner%20of%20chat.png)
